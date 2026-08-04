@@ -1,26 +1,24 @@
 # BZFlag
 
-<!-- markdownlint-disable MD013 -->
-<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD013 MD033 -->
 <p>
-  <img align="left" hspace="20" src="docs/images/bzflag-icon.png" width="147"
-    alt="BZFlag project icon: a neon tank beside a capture flag" />
+  <img align="left" hspace="20" src="docs/images/bzflag-icon.png" width="147" alt="BZFlag project icon: a neon tank beside a capture flag" />
+  <a href="https://github.com/stephenlclarke/bzflag/actions/workflows/ci.yml?query=branch%3Amain"><img alt="CI" src="https://github.com/stephenlclarke/bzflag/actions/workflows/ci.yml/badge.svg?branch=main" /></a>
+  <a href="https://github.com/stephenlclarke/bzflag/actions/workflows/codeql.yml?query=branch%3Amain"><img alt="CodeQL" src="https://github.com/stephenlclarke/bzflag/actions/workflows/codeql.yml/badge.svg?branch=main" /></a>
+  <a href="https://github.com/stephenlclarke/bzflag/actions/workflows/docs.yml?query=branch%3Amain"><img alt="Documentation" src="https://github.com/stephenlclarke/bzflag/actions/workflows/docs.yml/badge.svg?branch=main" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag"><img alt="Quality Gate Status" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&amp;metric=alert_status" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag"><img alt="Coverage" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&amp;metric=coverage" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag"><img alt="Bugs" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&amp;metric=bugs" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag"><img alt="Code Smells" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&amp;metric=code_smells" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag"><img alt="Security Rating" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&amp;metric=security_rating" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag"><img alt="Maintainability Rating" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&amp;metric=sqale_rating" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag"><img alt="Duplicated Lines" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&amp;metric=duplicated_lines_density" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag"><img alt="Lines of Code" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&amp;metric=ncloc" /></a>
+  <img alt="Repo Visitors" src="https://visitor-badge.laobi.icu/badge?page_id=stephenlclarke.bzflag" />
 </p>
 <br clear="left" />
+<br>
 <!-- markdownlint-enable MD033 -->
-
-[![CI](https://github.com/stephenlclarke/bzflag/actions/workflows/ci.yml/badge.svg)](https://github.com/stephenlclarke/bzflag/actions/workflows/ci.yml)
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag)
-[![Bugs](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&metric=bugs)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag)
-[![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag)
-[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&metric=coverage)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag)
-[![Duplicated Lines (%)](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&metric=duplicated_lines_density)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag)
-[![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&metric=ncloc)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag)
-[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag)
-[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag)
-[![Technical Debt](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&metric=sqale_index)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag)
-[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag)
-[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag)
 
 BZFlag is a native macOS SwiftUI remake of the classic 3D tank-battle game. It preserves the defining local game rules from the historical source: a tank arena with solid buildings, first-person view and radar, normal 3.5-second shots and reloads, Jumping at the original 19 m/s launch velocity, Quick Turn's 1.5× turn multiplier, Ricochet shots, flags picked up by driving over them, and win/loss scoring.
 
