@@ -7,6 +7,9 @@ let package = Package(
   products: [
     .executable(name: "BZFlagApp", targets: ["BZFlagApp"])
   ],
+  dependencies: [
+    .package(url: "https://github.com/swiftlang/swift-docc-plugin.git", from: "1.5.0")
+  ],
   targets: [
     .target(name: "BZFlagCore"),
     .executableTarget(name: "BZFlagApp", dependencies: ["BZFlagCore"]),

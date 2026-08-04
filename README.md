@@ -1,6 +1,14 @@
 # BZFlag
 
 <!-- markdownlint-disable MD013 -->
+<!-- markdownlint-disable MD033 -->
+<p>
+  <img align="left" hspace="20" src="docs/images/bzflag-icon.png" width="147"
+    alt="BZFlag project icon: a neon tank beside a capture flag" />
+</p>
+<br clear="left" />
+<!-- markdownlint-enable MD033 -->
+
 [![CI](https://github.com/stephenlclarke/bzflag/actions/workflows/ci.yml/badge.svg)](https://github.com/stephenlclarke/bzflag/actions/workflows/ci.yml)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag)
 [![Bugs](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_bzflag&metric=bugs)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_bzflag)
@@ -47,6 +55,15 @@ brew tap stephenlclarke/tap
 brew install --HEAD stephenlclarke/tap/bzflag
 bzflag
 ```
+
+## Documentation
+
+The [DocC developer documentation][bzflag-docs] covers arena geometry, tank
+motion, flag effects, projectile rules, and local-match scoring APIs.
+
+[bzflag-docs]: https://stephenlclarke.github.io/projects/bzflag/
+
+Build the same static documentation locally with `make docs`.
 
 ## Quality workflow
 
